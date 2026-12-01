@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: stackpulse
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=optional
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: BRAND_NAME
+        value: StackPulse
+      - key: ADMIN_PASSWORD
+        sync: false
