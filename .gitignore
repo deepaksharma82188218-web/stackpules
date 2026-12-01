@@ -23,3 +23,9 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+
+# Separate project / local files - do not upload
+StackPulse/
+Claude outputs/
+.bolt/
